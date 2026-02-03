@@ -1,0 +1,45 @@
+<template>
+    <table border=1>
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Index</th>
+                <th>Fruits</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr v-for = "i,index in fruits" :key="i.id" :style="{'background-color': i.id % 2 === 0 ? 'pink' : 'yellow'}">
+                <th>{{i.id}}</th>
+                <th>{{index}}</th>
+                <th>{{i.fname}}</th>
+            </tr>
+        </tbody>
+    </table>
+</template>
+<script>
+    export default{
+        name:'TableFlow',
+        data(){
+            return{
+               fruits:[
+                {
+                    id:1,
+                    fname:'Apple'
+                },
+                {
+                    id:2,
+                    fname:'Banana'
+                },
+                {
+                    id:3,
+                    fname:'PineApple'
+                },
+                {
+                    id:4,
+                    fname:'Mango'
+                }
+               ] 
+            }
+        }
+    }
+</script>
